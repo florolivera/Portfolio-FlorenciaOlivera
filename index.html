@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <title>Florencia Olivera | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio personal: presentación estética con foto, logos de tecnologías con pop-ups futuros y tarjetas de proyectos que enlazan a GitHub."
+    />
+  </head>
+  <body>
+    <!-- Menú / Navegación principal -->
+    <header>
+      <nav aria-label="Navegación principal">
+        <a href="#inicio" aria-label="Ir al inicio">Florencia Olivera</a>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#tecnologias">Tecnologías</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#redes">Redes</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+      <!-- Presentación estética (nombre + presentación + foto) -->
+      <section id="inicio" aria-labelledby="presentacion-titulo">
+        <div aria-label="Presentación" role="group">
+          <div>
+            <h1 id="presentacion-titulo">Florencia Olivera</h1>
+            <p>Desarrolladora FullStack</p>
+            <p>
+              Soy desarrolladora de software con experiencia en backend, ganando
+              experiencia en el desarrollo frontend para ampliar mi stack.
+            </p>
+            <p>
+              <a href="#proyectos">Ver proyectos</a>
+              <a href="#redes">Contactar</a>
+              <a href="assets/Curriculum_Florencia_Olivera.pdf" download
+                >Descargar CV</a
+              >
+            </p>
+            <ul>
+              <li><strong>Experiencia:</strong> 3 años</li>
+              <li><strong>Ubicación:</strong> Buenos Aires, AR</li>
+              <li><strong>Disponibilidad:</strong> Inmediata</li>
+            </ul>
+          </div>
+          <figure>
+            <img src="assets/Foto_Presentacion.jpg" alt="Foto de Tu Nombre" />
+            <figcaption>Florencia Olivera — Buenos Aires, Argentina</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Tecnologías: solo logos (futuros pop-ups al hacer clic) -->
+      <section id="tecnologias" aria-labelledby="tecnologias-titulo">
+        <h2 id="tecnologias-titulo">Tecnologías</h2>
+        <ul role="list">
+          <!-- Cada logo es un botón preparado para abrir un modal (a implementar con JS) -->
+          <li>
+            <button
+              type="button"
+              aria-label="C# "
+              aria-haspopup="dialog"
+              aria-controls="modal-tech"
+              data-tech="csharp"
+            >
+              <img src="assets/logos/csharp.png" alt="C#" />
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label=".NET "
+              aria-haspopup="dialog"
+              aria-controls="modal-tech"
+              data-tech="dotnet"
+            >
+              <img src="assets/logos/dotnet.webp" alt=".NET" />
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="ASP.NET Core "
+              aria-haspopup="dialog"
+              aria-controls="modal-tech"
+              data-tech="aspnetcore"
+            >
+              <img src="assets/logos/asp.net.png" alt="ASP.NET Core" />
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="SQL Server "
+              aria-haspopup="dialog"
+              aria-controls="modal-tech"
+              data-tech="sqlserver"
+            >
+              <img src="assets/logos/sql.webp" alt="SQL Server" />
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="Azure "
+              aria-haspopup="dialog"
+              aria-controls="modal-tech"
+              data-tech="azure"
+            >
+              <img src="assets/logos/azure.webp" alt="Azure" />
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="Git "
+              aria-haspopup="dialog"
+              aria-controls="modal-tech"
+              data-tech="git"
+            >
+              <img src="assets/logos/git.webp" alt="Git" />
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="Angular "
+              aria-haspopup="dialog"
+              aria-controls="modal-tech"
+              data-tech="angular"
+            >
+              <img src="assets/logos/angular.png" alt="Angular" />
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="JavaScript "
+              aria-haspopup="dialog"
+              aria-controls="modal-tech"
+              data-tech="javascript"
+            >
+              <img src="assets/logos/javascript.webp" alt="JavaScript" />
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="Java "
+              aria-haspopup="dialog"
+              aria-controls="modal-tech"
+              data-tech="java"
+            >
+              <img src="assets/logos/java.webp" alt="Java" />
+            </button>
+          </li>
+        </ul>
+
+        <!-- Modal genérico para tecnologías (estructura; JS lo completará) -->
+        <section
+          id="modal-tech"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="modal-tech-title"
+          hidden
+        >
+          <div>
+            <h3 id="modal-tech-title">Tecnología</h3>
+            <div id="modal-tech-body">
+              <!-- JS: insertar detalles de la tecnología seleccionada -->
+            </div>
+            <button type="button" aria-label="Cerrar" data-close="modal-tech">
+              Cerrar
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <!-- Proyectos: tarjetas que linkean al repo de GitHub -->
+      <section id="proyectos" aria-labelledby="proyectos-titulo">
+        <h2 id="proyectos-titulo">Proyectos</h2>
+        <div>
+          <a
+            class="project-card"
+            href="https://github.com/florolivera/emetr3s-web"
+            target="_blank"
+            rel="noopener"
+            aria-label="Abrir repositorio de Proyecto 1 en GitHub"
+          >
+            <article>
+              <figure>
+                <img
+                  src="assets/projects/proyecto_web.png"
+                  alt="Miniatura del Proyecto 1"
+                />
+                <figcaption>
+                  Proyecto 1 — Landing page empresa EMETR3S
+                </figcaption>
+              </figure>
+              <header>
+                <h3>Proyecto 1 — Landing page empresa EMETR3S</h3>
+                <p>HTML · CSS · JavaScript</p>
+              </header>
+            </article>
+          </a>
+
+          <a
+            class="project-card"
+            href="https://github.com/florolivera/tp-winform-equipo-16A"
+            target="_blank"
+            rel="noopener"
+            aria-label="Abrir repositorio de Proyecto 2 en GitHub"
+          >
+            <article>
+              <figure>
+                <img
+                  src="assets/projects/proyecto_winforms.png"
+                  alt="Miniatura del Proyecto 2"
+                />
+                <figcaption>Proyecto 2 — Catalogo Negocio</figcaption>
+              </figure>
+              <header>
+                <h3>Proyecto 2 — Catalogo Negocio</h3>
+                <p>C# · WinForms · .NET · SQL Server</p>
+              </header>
+            </article>
+          </a>
+
+          <!-- Duplicar <a class="project-card"> para más proyectos -->
+        </div>
+      </section>
+
+      <!-- Redes -->
+      <section id="redes" aria-labelledby="redes-titulo">
+        <h2 id="redes-titulo">Redes</h2>
+        <ul>
+          <li>
+            <a
+              href="https://github.com/florolivera"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/florencia-susana-olivera-a91a45234/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+          </li>
+          <li><a href="mailto:florencias.olivera01@gmail.com">Email</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Tu Nombre. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
